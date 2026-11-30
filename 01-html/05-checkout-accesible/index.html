@@ -6,6 +6,99 @@
     <title>Checkout</title>
   </head>
   <body>
-    <!-- Construye aquí la pantalla completa. -->
+    <header>
+      <p>Tienda Online</p>
+    </header>
+
+    <nav>
+      <ol>
+        <li>Carrito</li>
+        <li>Envío</li>
+        <li>Pago</li>
+      </ol>
+    </nav>
+
+    <main>
+      <h1>Finalizar compra</h1>
+
+      <section>
+        <h2>Resumen de productos</h2>
+
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Producto</th>
+              <th scope="col">Cantidad</th>
+              <th scope="col">Precio</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Teclado</th>
+              <td>1</td>
+              <td>65€</td>
+            </tr>
+            <tr>
+              <td>Ratón</th>
+              <td>2</td>
+              <td>50€</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Dirección de envío</legend>
+
+          <div>
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" required />
+          </div>
+
+          <div>
+            <label for="direccion">Dirección</label>
+            <input type="text" id="direccion" name="direccion" required />
+          </div>
+
+          <div>
+            <label for="ciudad">Ciudad</label>
+            <input type="text" id="ciudad" name="ciudad" required />
+          </div>
+
+          <div>
+            <input type="radio" id="envio-estandar" name="metodo-envio" value="estandar" required />
+            <label for="envio-estandar">Envío estándar</label>
+          </div>
+
+          <div>
+            <input type="radio" id="envio-express" name="metodo-envio" value="express" />
+            <label for="envio-express">Envío exprés</label>
+          </div>
+          
+        </fieldset>
+
+        <section>
+          <h2>Resumen económico</h2>
+
+          <dl>
+            <div>
+              <dt>Subtotal</dt>
+              <dd>115€</dd>
+            </div>
+            <div>
+              <dt>Total</dt>
+              <dd>115€</dd>
+            </div>
+          </dl>
+        </section>
+
+        <button type="submit">Finalizar compra</button>
+      </form>
+    </main>
+
+    <footer>
+      <p><a href="#">Contacta con atención al cliente</a>.</p>
+    </footer>
   </body>
 </html>
