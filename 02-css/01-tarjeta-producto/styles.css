@@ -1,1 +1,70 @@
-/* Escribe aquí tus estilos. */
+:root {
+  --color-text: #000000;
+  --color-bg: #ffffff;
+  --color-border: #000000;
+  --color-primary: #0022ff;
+  --space: 16px;
+  --radius: 8px;
+}
+
+body {
+  color: var(--color-text);
+  margin: var(--space);
+}
+
+img {
+  max-width: 100%;
+}
+
+.product-card {
+  background: var(--color-bg);
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--color-border);
+  border-radius: var(--radius);
+  padding: var(--space);
+  max-width: 384px;
+}
+
+.product-card__body {
+  padding-top: var(--space);
+}
+
+.product-card__body > * {
+  margin: 0;
+}
+
+.product-card__category {
+  font-size: 14px;
+}
+
+.product-card__body h1 {
+  font-size: 20px;
+}
+
+.product-card__price {
+  font-weight: bold;
+}
+
+.product-card__body button {
+  border: none;
+  border-radius: var(--radius);
+  padding-top: var(--space);
+  padding-bottom: var(--space);
+  padding-left: 24px;
+  padding-right: 24px;
+  margin-top: var(--space);
+  background: var(--color-primary);
+  color: #ffffff;
+}
+
+.product-card__body button:hover {
+  background: #1d4ed8;
+}
+
+.product-card__body button:focus-visible {
+  outline-width: 2px;
+  outline-style: solid;
+  outline-color: var(--color-primary);
+  outline-offset: 2px;
+}
