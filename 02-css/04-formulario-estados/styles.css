@@ -1,1 +1,154 @@
-/* Escribe aquí tus estilos. */
+
+form{
+    background-color: rgb(216, 255, 254);
+    padding-top: 16px;
+    padding-bottom: 16px;
+    padding-left: 24px;
+    padding-right: 24px;
+    border-radius: 24px;
+    border-color: black;
+    border-width: 1px;
+    border-style: solid;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+small{
+    color: gray;
+}
+
+.field{
+    display: grid;
+    width: 320px;
+    padding: 8px;
+    row-gap: 4px;
+}
+
+.field:has(> [required]) > label::after{
+    content: " *";
+    color: rgb(140, 0, 0);
+}
+
+.field:has(> :user-invalid)::after{
+    content: "⚠ Revisa este campo";
+    color: rgb(170, 0, 0);
+    font-size: 12px;
+}
+
+.field>input{
+    outline: none;
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 4px;
+    border-color: lightgray;
+}
+
+.field>input:hover{
+    outline: none;
+    border-style: solid;
+    border-color: rgb(140, 140, 140);
+}
+
+.field>input:focus{
+    outline: none;
+}
+
+.field>input:focus-visible{
+    outline: none;
+    border-width: 1px;
+    border-style: solid;
+    border-color: blue;
+}
+
+.field>input:disabled{
+    background-color: darkgray;
+    color: black;
+}
+
+.field>input:user-invalid{
+    border-color: red;
+    border-style: dashed;
+    outline-color: red;
+    outline-style: solid;
+    outline-width: 3px;
+}
+
+
+
+.field>select{
+    background-color: white;
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 4px;
+    border-color: lightgray
+}
+
+.field>select:hover{
+    border-style: solid;
+    border-color: rgb(140, 140, 140);
+}
+
+.field>select:focus{
+    outline: none;
+}
+
+.field>select:focus-visible{
+    outline: none;
+    border-width: 1px;
+    border-style: solid;
+    border-color: blue;
+}
+
+.field>select:user-invalid{
+    border-color: red;
+    border-style: dashed;
+    outline-color: red;
+    outline-style: solid;
+    outline-width: 3px;
+}
+
+.field>select:disabled{
+    background-color: darkgray;
+    color: black;
+}
+
+button{
+    outline: none;
+    background-color: rgb(98, 184, 255);
+    border-style: solid;
+    border-radius: 16px;
+    border-width: 2px;
+    border-color: rgb(98, 184, 255);
+}
+
+button:hover{
+    outline: none;
+    background-color: rgb(128, 204, 255);
+    border-style: solid;
+    border-radius: 16px;
+    border-width: 2px;
+    border-color: rgb(128, 204, 255);
+}
+
+button:focus{
+    outline: none;
+}
+
+button:focus-visible{
+    background-color: rgb(128, 204, 255);
+    border-style: solid;
+    border-radius: 16px;
+    border-width: 2px;
+    border-color: rgb(128, 204, 255);
+}
+
+button:disabled{
+    outline: none;
+    background-color: darkgray;
+    color: black;
+    border-color: darkgray;
+    cursor: not-allowed;
+}
+
